@@ -1,6 +1,7 @@
 # Hi 👋, I'm nxm3647
 
-### A passionate developer from around the world
+### I am a Computer Science student at the University of Texas at Arlington, passionate about problem-solving, databases, and systems programming.
+I am seeking a Summer 2026 internship.
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=nxm3647&label=Profile views&color=0e75b6&style=flat" alt="nxm3647" /> </p>
 
